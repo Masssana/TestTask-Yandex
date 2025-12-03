@@ -1,5 +1,6 @@
 package tests;
 
+import helpers.Config;
 import helpers.PetApiHelper;
 import io.restassured.RestAssured;
 import io.restassured.parsing.Parser;
@@ -9,7 +10,7 @@ import org.junit.jupiter.api.Test;
 import static io.restassured.RestAssured.given;
 import static org.hamcrest.Matchers.*;
 public class PetNegativeTests {
-    private static final String API_URL = "https://petstore.swagger.io/v2";
+    private static final String API_URL = Config.apiUrl();
 
     @BeforeAll
     public static void setup() {

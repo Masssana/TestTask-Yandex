@@ -1,5 +1,6 @@
 package tests;
 
+import helpers.Config;
 import helpers.PetApiHelper;
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
@@ -17,7 +18,7 @@ import static org.hamcrest.Matchers.*;
 @TestMethodOrder(MethodOrderer.OrderAnnotation.class)
 public class PetCrudTest {
 
-    private static final String API_URL = "https://petstore.swagger.io/v2";
+    private static final String API_URL = Config.apiUrl();
 
     @BeforeAll
     public static void setUp() {

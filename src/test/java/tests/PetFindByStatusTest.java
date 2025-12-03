@@ -1,5 +1,6 @@
 package tests;
 
+import helpers.Config;
 import helpers.PetApiHelper;
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
@@ -20,7 +21,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 @TestMethodOrder(MethodOrderer.OrderAnnotation.class)
 public class PetFindByStatusTest {
-    private static final String API_URL = "https://petstore.swagger.io/v2";
+    private static final String API_URL = Config.apiUrl();
 
     private static final String TEST_STATUS = "available";
 

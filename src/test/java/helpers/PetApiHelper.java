@@ -9,7 +9,6 @@ import java.util.List;
 import static io.restassured.RestAssured.given;
 
 public class PetApiHelper {
-    private static final String API_KEY = "special-key";
 
     public static Long PET_ID;
 
@@ -39,7 +38,7 @@ public class PetApiHelper {
     public static Response deletePet(Long id) {
         return given().
                 pathParam("petId", id)
-                .header("api_key", API_KEY)
+                .header("api_key", Config.apiKey())
                 .when()
                 .delete("/pet/{petId}");
     }
