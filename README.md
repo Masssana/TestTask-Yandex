@@ -1,4 +1,4 @@
-REST API Tests for Swagger PetStore
+REST API Tests for PetStore
 Этот проект содержит автоматизированные тесты для публичного API PetStore
 
 Тесты написаны на Java 21 с использованием Maven, JUnit 5 и RestAssured.
